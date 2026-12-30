@@ -1,0 +1,12 @@
+{
+  "label": "Nordrhein-Westfalen",
+  "dataDate": "2026-12-29",
+  "roads": {
+    "file": "roads-v3-2026-12-29.bin",
+    "bytes": 11545026
+  },
+  "places": {
+    "file": "places-v3-2026-12-29.bin",
+    "bytes": 3469944
+  }
+}
