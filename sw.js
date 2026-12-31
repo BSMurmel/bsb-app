@@ -1,9 +1,9 @@
 /* Lets the app start without reception. The build fills in the capital names. */
-const SHELL = "bsb-shell-e41bbacc31a7";
-const FILES = ["./","assets/MapView-CuseEsrN.js","assets/accident-spots-DmPSaF9L.js","assets/barlow-latin-400-normal-szvvFNgt.woff2","assets/barlow-latin-600-normal-DFH1XzM5.woff2","assets/emblem-Bj_dYzX8.webp","assets/index-BgA6LDrL.css","assets/index-DFkYNsFk.js","assets/logo-CE6IxMrz.webp","assets/motorcycle-bans-CGxkhfe-.js","assets/region.worker-DiJFosqP.js","assets/roads-Dn7inemr.webp","assets/saira-latin-600-normal-BC-GgC5C.woff2","assets/service-worker-CSbrbcbH.js","icons/apple-touch-icon.png","icons/icon-192.png","icons/icon-512.png","icons/icon-maskable-512.png","manifest.webmanifest","maplibre-gl-worker.mjs","region/manifest.json","traffic/motorways.json","traffic/roadworks.json"];
-const ENTRY = "assets/index-DFkYNsFk.js";
+const SHELL = "bsb-shell-dd21204578f5";
+const FILES = ["./","assets/MapView-CZeU_A-C.js","assets/accident-spots-DmPSaF9L.js","assets/barlow-latin-400-normal-szvvFNgt.woff2","assets/barlow-latin-600-normal-DFH1XzM5.woff2","assets/emblem-Bj_dYzX8.webp","assets/index-ecZikiyo.css","assets/index-plpNPSna.js","assets/logo-CE6IxMrz.webp","assets/motorcycle-bans-CGxkhfe-.js","assets/region.worker-DmqIGlkb.js","assets/roads-Dn7inemr.webp","assets/saira-latin-600-normal-BC-GgC5C.woff2","assets/service-worker-CciHFHVl.js","icons/apple-touch-icon.png","icons/icon-192.png","icons/icon-512.png","icons/icon-maskable-512.png","manifest.webmanifest","maplibre-gl-worker.mjs","region/manifest.json","traffic/motorways.json","traffic/roadworks.json"];
+const ENTRY = "assets/index-plpNPSna.js";
 const REGION = "bsb-region";
-const VOICES = ["female-v1.bin","male-v1.bin"];
+const VOICES = ["female-v2.bin","male-v2.bin"];
 const MAP = "bsb-map";
 const MAP_ORIGIN = "https://tiles.openfreemap.org";
 /** Map tiles that were seen, roughly 30 to 60 MB. The oldest make room. */
