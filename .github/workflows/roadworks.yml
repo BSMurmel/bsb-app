@@ -28,10 +28,11 @@ jobs:
         env:
           GH_TOKEN: ${{ github.token }}
         run: |
-          git diff --quiet -- traffic && exit 0
+          git add -- traffic
+          git diff --cached --quiet && exit 0
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git commit -qm "Update the roadworks" -- traffic
+          git commit -qm "Update the roadworks"
           git pull -q --rebase origin main
           git push origin HEAD:main
           # A push from here does not start a build of the page on its own.
