@@ -2,11 +2,529 @@
   "label": "Nordrhein-Westfalen",
   "dataDate": "2026-12-29",
   "roads": {
-    "file": "roads-v3-2026-12-29.bin",
-    "bytes": 11545026
+    "file": "roads-v4-2026-12-29.bin",
+    "bytes": 11659594
   },
   "places": {
-    "file": "places-v3-2026-12-29.bin",
-    "bytes": 3469944
-  }
+    "file": "places-v4-2026-12-29.bin",
+    "bytes": 3663599
+  },
+  "pois": {
+    "file": "pois-v5-2026-12-29.bin",
+    "bytes": 1118212
+  },
+  "houses": [
+    {
+      "file": "houses-0-v4-2026-12-29.bin",
+      "bytes": 110207
+    },
+    {
+      "file": "houses-1-v4-2026-12-29.bin",
+      "bytes": 154519
+    },
+    {
+      "file": "houses-2-v4-2026-12-29.bin",
+      "bytes": 154448
+    },
+    {
+      "file": "houses-3-v4-2026-12-29.bin",
+      "bytes": 133311
+    },
+    {
+      "file": "houses-4-v4-2026-12-29.bin",
+      "bytes": 177575
+    },
+    {
+      "file": "houses-5-v4-2026-12-29.bin",
+      "bytes": 187216
+    },
+    {
+      "file": "houses-6-v4-2026-12-29.bin",
+      "bytes": 215156
+    },
+    {
+      "file": "houses-7-v4-2026-12-29.bin",
+      "bytes": 236310
+    },
+    {
+      "file": "houses-8-v4-2026-12-29.bin",
+      "bytes": 146229
+    },
+    {
+      "file": "houses-9-v4-2026-12-29.bin",
+      "bytes": 89372
+    },
+    {
+      "file": "houses-10-v4-2026-12-29.bin",
+      "bytes": 240572
+    },
+    {
+      "file": "houses-11-v4-2026-12-29.bin",
+      "bytes": 68451
+    },
+    {
+      "file": "houses-12-v4-2026-12-29.bin",
+      "bytes": 163260
+    },
+    {
+      "file": "houses-13-v4-2026-12-29.bin",
+      "bytes": 127855
+    },
+    {
+      "file": "houses-14-v4-2026-12-29.bin",
+      "bytes": 199025
+    },
+    {
+      "file": "houses-15-v4-2026-12-29.bin",
+      "bytes": 125047
+    },
+    {
+      "file": "houses-16-v4-2026-12-29.bin",
+      "bytes": 209949
+    },
+    {
+      "file": "houses-17-v4-2026-12-29.bin",
+      "bytes": 125239
+    },
+    {
+      "file": "houses-18-v4-2026-12-29.bin",
+      "bytes": 112521
+    },
+    {
+      "file": "houses-19-v4-2026-12-29.bin",
+      "bytes": 223822
+    },
+    {
+      "file": "houses-20-v4-2026-12-29.bin",
+      "bytes": 146866
+    },
+    {
+      "file": "houses-21-v4-2026-12-29.bin",
+      "bytes": 120784
+    },
+    {
+      "file": "houses-22-v4-2026-12-29.bin",
+      "bytes": 60795
+    },
+    {
+      "file": "houses-23-v4-2026-12-29.bin",
+      "bytes": 209807
+    },
+    {
+      "file": "houses-24-v4-2026-12-29.bin",
+      "bytes": 60599
+    },
+    {
+      "file": "houses-25-v4-2026-12-29.bin",
+      "bytes": 137351
+    },
+    {
+      "file": "houses-26-v4-2026-12-29.bin",
+      "bytes": 60848
+    },
+    {
+      "file": "houses-27-v4-2026-12-29.bin",
+      "bytes": 195850
+    },
+    {
+      "file": "houses-28-v4-2026-12-29.bin",
+      "bytes": 127471
+    },
+    {
+      "file": "houses-29-v4-2026-12-29.bin",
+      "bytes": 260177
+    },
+    {
+      "file": "houses-30-v4-2026-12-29.bin",
+      "bytes": 306831
+    },
+    {
+      "file": "houses-31-v4-2026-12-29.bin",
+      "bytes": 569171
+    },
+    {
+      "file": "houses-32-v4-2026-12-29.bin",
+      "bytes": 276538
+    },
+    {
+      "file": "houses-33-v4-2026-12-29.bin",
+      "bytes": 138753
+    },
+    {
+      "file": "houses-34-v4-2026-12-29.bin",
+      "bytes": 236747
+    },
+    {
+      "file": "houses-35-v4-2026-12-29.bin",
+      "bytes": 390441
+    },
+    {
+      "file": "houses-36-v4-2026-12-29.bin",
+      "bytes": 444638
+    },
+    {
+      "file": "houses-37-v4-2026-12-29.bin",
+      "bytes": 386265
+    },
+    {
+      "file": "houses-38-v4-2026-12-29.bin",
+      "bytes": 446601
+    },
+    {
+      "file": "houses-39-v4-2026-12-29.bin",
+      "bytes": 245725
+    },
+    {
+      "file": "houses-40-v4-2026-12-29.bin",
+      "bytes": 322377
+    },
+    {
+      "file": "houses-41-v4-2026-12-29.bin",
+      "bytes": 458254
+    },
+    {
+      "file": "houses-42-v4-2026-12-29.bin",
+      "bytes": 595866
+    },
+    {
+      "file": "houses-43-v4-2026-12-29.bin",
+      "bytes": 335072
+    },
+    {
+      "file": "houses-44-v4-2026-12-29.bin",
+      "bytes": 285330
+    },
+    {
+      "file": "houses-45-v4-2026-12-29.bin",
+      "bytes": 849407
+    },
+    {
+      "file": "houses-46-v4-2026-12-29.bin",
+      "bytes": 598120
+    },
+    {
+      "file": "houses-47-v4-2026-12-29.bin",
+      "bytes": 386670
+    },
+    {
+      "file": "houses-48-v4-2026-12-29.bin",
+      "bytes": 232127
+    },
+    {
+      "file": "houses-49-v4-2026-12-29.bin",
+      "bytes": 282168
+    },
+    {
+      "file": "houses-50-v4-2026-12-29.bin",
+      "bytes": 608135
+    },
+    {
+      "file": "houses-51-v4-2026-12-29.bin",
+      "bytes": 149755
+    },
+    {
+      "file": "houses-52-v4-2026-12-29.bin",
+      "bytes": 39705
+    },
+    {
+      "file": "houses-53-v4-2026-12-29.bin",
+      "bytes": 115386
+    },
+    {
+      "file": "houses-54-v4-2026-12-29.bin",
+      "bytes": 168698
+    },
+    {
+      "file": "houses-55-v4-2026-12-29.bin",
+      "bytes": 85078
+    },
+    {
+      "file": "houses-56-v4-2026-12-29.bin",
+      "bytes": 126582
+    },
+    {
+      "file": "houses-57-v4-2026-12-29.bin",
+      "bytes": 104349
+    },
+    {
+      "file": "houses-58-v4-2026-12-29.bin",
+      "bytes": 133474
+    },
+    {
+      "file": "houses-59-v4-2026-12-29.bin",
+      "bytes": 93412
+    },
+    {
+      "file": "houses-60-v4-2026-12-29.bin",
+      "bytes": 74833
+    },
+    {
+      "file": "houses-61-v4-2026-12-29.bin",
+      "bytes": 72905
+    },
+    {
+      "file": "houses-62-v4-2026-12-29.bin",
+      "bytes": 82510
+    },
+    {
+      "file": "houses-63-v4-2026-12-29.bin",
+      "bytes": 84261
+    },
+    {
+      "file": "houses-64-v4-2026-12-29.bin",
+      "bytes": 39263
+    },
+    {
+      "file": "houses-65-v4-2026-12-29.bin",
+      "bytes": 143868
+    },
+    {
+      "file": "houses-66-v4-2026-12-29.bin",
+      "bytes": 102931
+    },
+    {
+      "file": "houses-67-v4-2026-12-29.bin",
+      "bytes": 141177
+    },
+    {
+      "file": "houses-68-v4-2026-12-29.bin",
+      "bytes": 62470
+    },
+    {
+      "file": "houses-69-v4-2026-12-29.bin",
+      "bytes": 83849
+    },
+    {
+      "file": "houses-70-v4-2026-12-29.bin",
+      "bytes": 48777
+    },
+    {
+      "file": "houses-71-v4-2026-12-29.bin",
+      "bytes": 73624
+    },
+    {
+      "file": "houses-72-v4-2026-12-29.bin",
+      "bytes": 123612
+    },
+    {
+      "file": "houses-73-v4-2026-12-29.bin",
+      "bytes": 144908
+    },
+    {
+      "file": "houses-74-v4-2026-12-29.bin",
+      "bytes": 116904
+    },
+    {
+      "file": "houses-75-v4-2026-12-29.bin",
+      "bytes": 60093
+    },
+    {
+      "file": "houses-76-v4-2026-12-29.bin",
+      "bytes": 158392
+    },
+    {
+      "file": "houses-77-v4-2026-12-29.bin",
+      "bytes": 70619
+    },
+    {
+      "file": "houses-78-v4-2026-12-29.bin",
+      "bytes": 236994
+    },
+    {
+      "file": "houses-79-v4-2026-12-29.bin",
+      "bytes": 73121
+    },
+    {
+      "file": "houses-80-v4-2026-12-29.bin",
+      "bytes": 91475
+    },
+    {
+      "file": "houses-81-v4-2026-12-29.bin",
+      "bytes": 96983
+    },
+    {
+      "file": "houses-82-v4-2026-12-29.bin",
+      "bytes": 122388
+    },
+    {
+      "file": "houses-83-v4-2026-12-29.bin",
+      "bytes": 91903
+    },
+    {
+      "file": "houses-84-v4-2026-12-29.bin",
+      "bytes": 62696
+    },
+    {
+      "file": "houses-85-v4-2026-12-29.bin",
+      "bytes": 59065
+    },
+    {
+      "file": "houses-86-v4-2026-12-29.bin",
+      "bytes": 81852
+    },
+    {
+      "file": "houses-87-v4-2026-12-29.bin",
+      "bytes": 83492
+    },
+    {
+      "file": "houses-88-v4-2026-12-29.bin",
+      "bytes": 179002
+    },
+    {
+      "file": "houses-89-v4-2026-12-29.bin",
+      "bytes": 149025
+    },
+    {
+      "file": "houses-90-v4-2026-12-29.bin",
+      "bytes": 319621
+    },
+    {
+      "file": "houses-91-v4-2026-12-29.bin",
+      "bytes": 50451
+    },
+    {
+      "file": "houses-92-v4-2026-12-29.bin",
+      "bytes": 71759
+    },
+    {
+      "file": "houses-93-v4-2026-12-29.bin",
+      "bytes": 179193
+    },
+    {
+      "file": "houses-94-v4-2026-12-29.bin",
+      "bytes": 81106
+    },
+    {
+      "file": "houses-95-v4-2026-12-29.bin",
+      "bytes": 158043
+    },
+    {
+      "file": "houses-96-v4-2026-12-29.bin",
+      "bytes": 65581
+    },
+    {
+      "file": "houses-97-v4-2026-12-29.bin",
+      "bytes": 283621
+    },
+    {
+      "file": "houses-98-v4-2026-12-29.bin",
+      "bytes": 132197
+    },
+    {
+      "file": "houses-99-v4-2026-12-29.bin",
+      "bytes": 116528
+    },
+    {
+      "file": "houses-100-v4-2026-12-29.bin",
+      "bytes": 146855
+    },
+    {
+      "file": "houses-101-v4-2026-12-29.bin",
+      "bytes": 71726
+    },
+    {
+      "file": "houses-102-v4-2026-12-29.bin",
+      "bytes": 166018
+    },
+    {
+      "file": "houses-103-v4-2026-12-29.bin",
+      "bytes": 102631
+    },
+    {
+      "file": "houses-104-v4-2026-12-29.bin",
+      "bytes": 112929
+    },
+    {
+      "file": "houses-105-v4-2026-12-29.bin",
+      "bytes": 264214
+    },
+    {
+      "file": "houses-106-v4-2026-12-29.bin",
+      "bytes": 152880
+    },
+    {
+      "file": "houses-107-v4-2026-12-29.bin",
+      "bytes": 91651
+    },
+    {
+      "file": "houses-108-v4-2026-12-29.bin",
+      "bytes": 145760
+    },
+    {
+      "file": "houses-109-v4-2026-12-29.bin",
+      "bytes": 70088
+    },
+    {
+      "file": "houses-110-v4-2026-12-29.bin",
+      "bytes": 161027
+    },
+    {
+      "file": "houses-111-v4-2026-12-29.bin",
+      "bytes": 57814
+    },
+    {
+      "file": "houses-112-v4-2026-12-29.bin",
+      "bytes": 108415
+    },
+    {
+      "file": "houses-113-v4-2026-12-29.bin",
+      "bytes": 185868
+    },
+    {
+      "file": "houses-114-v4-2026-12-29.bin",
+      "bytes": 111344
+    },
+    {
+      "file": "houses-115-v4-2026-12-29.bin",
+      "bytes": 105330
+    },
+    {
+      "file": "houses-116-v4-2026-12-29.bin",
+      "bytes": 69377
+    },
+    {
+      "file": "houses-117-v4-2026-12-29.bin",
+      "bytes": 67156
+    },
+    {
+      "file": "houses-118-v4-2026-12-29.bin",
+      "bytes": 100782
+    },
+    {
+      "file": "houses-119-v4-2026-12-29.bin",
+      "bytes": 37622
+    },
+    {
+      "file": "houses-120-v4-2026-12-29.bin",
+      "bytes": 82495
+    },
+    {
+      "file": "houses-121-v4-2026-12-29.bin",
+      "bytes": 60165
+    },
+    {
+      "file": "houses-122-v4-2026-12-29.bin",
+      "bytes": 76131
+    },
+    {
+      "file": "houses-123-v4-2026-12-29.bin",
+      "bytes": 94793
+    },
+    {
+      "file": "houses-124-v4-2026-12-29.bin",
+      "bytes": 70722
+    },
+    {
+      "file": "houses-125-v4-2026-12-29.bin",
+      "bytes": 227754
+    },
+    {
+      "file": "houses-126-v4-2026-12-29.bin",
+      "bytes": 113830
+    },
+    {
+      "file": "houses-127-v4-2026-12-29.bin",
+      "bytes": 49931
+    }
+  ]
 }
