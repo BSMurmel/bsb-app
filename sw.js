@@ -1,7 +1,7 @@
 /* Lets the app start without reception. The build fills in the capital names. */
-const SHELL = "bsb-shell-d2ebdea314b0";
-const FILES = ["./","assets/MapView-DOJHZxoX.js","assets/barlow-latin-400-normal-szvvFNgt.woff2","assets/barlow-latin-600-normal-DFH1XzM5.woff2","assets/emblem-Bj_dYzX8.webp","assets/index-BH7M36lT.css","assets/index-lgqtvPVN.js","assets/logo-CE6IxMrz.webp","assets/region.worker-DUkMf1CC.js","assets/roads-Dn7inemr.webp","assets/saira-latin-600-normal-BC-GgC5C.woff2","assets/service-worker-doYWFQ2Q.js","icons/apple-touch-icon.png","icons/icon-192.png","icons/icon-512.png","icons/icon-maskable-512.png","manifest.webmanifest","maplibre-gl-worker.mjs","region/manifest.json","traffic/roadworks.json"];
-const ENTRY = "assets/index-lgqtvPVN.js";
+const SHELL = "bsb-shell-a9de46b5bc29";
+const FILES = ["./","assets/MapView-BDAs5qcq.js","assets/barlow-latin-400-normal-szvvFNgt.woff2","assets/barlow-latin-600-normal-DFH1XzM5.woff2","assets/emblem-Bj_dYzX8.webp","assets/index-BH7M36lT.css","assets/index-C-Fs0Hx_.js","assets/logo-CE6IxMrz.webp","assets/region.worker-C7nxLbxv.js","assets/roads-Dn7inemr.webp","assets/saira-latin-600-normal-BC-GgC5C.woff2","assets/service-worker-BpM80waS.js","icons/apple-touch-icon.png","icons/icon-192.png","icons/icon-512.png","icons/icon-maskable-512.png","manifest.webmanifest","maplibre-gl-worker.mjs","region/manifest.json","traffic/motorways.json","traffic/roadworks.json"];
+const ENTRY = "assets/index-C-Fs0Hx_.js";
 const REGION = "bsb-region";
 const VOICES = ["female-v1.bin","male-v1.bin"];
 const MAP = "bsb-map";
