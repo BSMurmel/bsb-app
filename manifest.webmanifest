@@ -1,7 +1,7 @@
 {
   "id": "./",
-  "name": "BSB – Bike Society Buddy",
-  "short_name": "BSB",
+  "name": "Bike Society Buddy",
+  "short_name": "Bike Society Buddy",
   "description": "Karte, Tourenplanung und Navigation für Motorradfahrer in Nordrhein-Westfalen.",
   "lang": "de",
   "start_url": "./",

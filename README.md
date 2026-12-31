@@ -1,4 +1,4 @@
-# BSB – Bike Society Buddy, Testversion
+# Bike Society Buddy, Testversion
 
 Fertig gebaute Browser-App zum Testen auf dem Telefon. Alle Angaben ohne Gewähr, Verkehrszeichen gehen immer vor.
 
