@@ -1,0 +1,13 @@
+[
+{"id":"bochum","source":"Stadt Bochum","used":true,"events":127,"state":"ok","since":"2026-12-31T20:24:37.479Z"},
+{"id":"duisburg","source":"Stadt Duisburg","used":true,"events":33,"state":"ok","since":"2026-12-31T20:24:37.479Z"},
+{"id":"koeln","source":"Stadt Köln","used":true,"events":41,"state":"ok","since":"2026-12-31T20:24:37.479Z"},
+{"id":"muelheim","source":"Stadt Mülheim an der Ruhr","used":true,"events":3,"state":"ok","since":"2026-12-31T20:24:37.479Z"},
+{"id":"oberhausen","source":"Stadt Oberhausen","used":true,"events":73,"state":"ok","since":"2026-12-31T20:24:37.479Z"},
+{"id":"nrw","source":"NRW.Mobidrom GmbH","used":true,"events":1,"state":"stale","since":"2026-12-31T20:24:37.479Z"},
+{"id":"dortmund","source":"Stadt Dortmund","used":true,"events":79,"state":"ok","since":"2026-12-31T20:24:37.479Z"},
+{"id":"muenster","source":"Stadt Münster","used":true,"events":20,"state":"ok","since":"2026-12-31T20:24:37.479Z"},
+{"id":"lvz","source":"LVZ.NRW Verkehrsinformationen","used":false,"state":"failed","events":0,"since":"2026-12-31T20:24:37.479Z"},
+{"id":"bonn","source":"Stadt Bonn","used":false,"state":"empty","events":0,"since":"2026-12-31T20:24:37.479Z"},
+{"id":"bergisch-gladbach","source":"Stadt Bergisch Gladbach","used":false,"state":"empty","events":0,"since":"2026-12-31T20:24:37.479Z"}
+]
