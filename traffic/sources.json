@@ -10,7 +10,7 @@
 {"id":"dortmund","source":"Stadt Dortmund","used":true,"events":68,"state":"ok","since":"2026-12-31T20:24:37.479Z"},
 {"id":"muenster","source":"Stadt Münster","used":true,"events":19,"undated":true,"state":"ok","since":"2026-12-31T20:24:37.479Z"},
 {"id":"bw","source":"MobiData BW","used":true,"events":419,"state":"ok","since":"2026-12-31T21:54:33.431Z"},
-{"id":"lms-bw","source":"Landesmeldestelle Baden-Württemberg über MobiData BW","used":true,"events":15,"state":"ok","since":"2026-12-31T21:54:33.431Z"},
-{"id":"autobahn","source":"Autobahn GmbH über MobiData BW","used":true,"events":1677,"state":"ok","since":"2026-12-31T21:54:33.431Z"},
+{"id":"lms-bw","source":"Landesmeldestelle Baden-Württemberg über MobiData BW","used":true,"events":57,"state":"ok","since":"2026-12-31T21:54:33.431Z"},
+{"id":"autobahn","source":"Autobahn GmbH über MobiData BW","used":true,"events":0,"state":"failed","since":"2027-01-02T03:04:55.246Z"},
 {"id":"lvz","source":"LVZ.NRW Verkehrsinformationen","used":false,"state":"failed","events":0,"since":"2026-12-31T20:24:37.479Z"}
 ]
